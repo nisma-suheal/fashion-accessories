@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Akssoosati offers the finest stylish and luxurious accessories to complete your elegance with confidence. Unique designs, high-quality materials, and exceptional customer service.">
+  <title>أكسسواراتي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Header Start -->
+  <header>
+    <div class="container header-container">
+      <div class="logo">
+        <a href="#">اكسسواراتي</a>
+      </div>
+
+      <nav>
+        <a href="#products">المنتجات</a>
+        <a href="#featured">مميز</a>
+        <a href="#about">عن المتجر</a>
+        <a href="#contact">تواصل</a>
+      </nav>
+
+      <div class="hamburger-cart">
+        <div class="hamburger">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon">
+            <path d="M4 5h16" />
+            <path d="M4 12h16" />
+            <path d="M4 19h16" />
+          </svg>
+        </div>
+
+        <div class="cart-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cart-svg">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count">0</span>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+    <!-- hero section -->
+    <section class="hero">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-content">
+        <h1>أكسسواراتي</h1>
+        <p>أفضل الأكسسوارات لتكمل أناقتك</p>
+        <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">تسوق الآن</button>
+      </div>
+      <div class="hero-image">
+        <img src="images/premium_photo-1709033404514-c3953af680b4.avif" alt="">
+      </div>
+    </section>
+
+    <!-- product section -->
+    <section id="products" class="container">
+      <h2>منتجاتنا</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="images/premium_photo-1681276170683-706111cf496e.avif" alt="خاتم">
+          <h3>خاتم أنيق</h3>
+          <p>خاتم ذهبي فاخر يناسب جميع المناسبات</p>
+              <button>إضافة للسلة</button>
+        </div>
+        <div class="product-card">
+          <img src="images/istockphoto-1474006050-612x612.webp" alt="ساعة">
+          <h3>ساعة فاخرة</h3>
+          <p>ساعة أنيقة بتصميم عصري</p>
+              <button>إضافة للسلة</button>
+        </div>
+        <div class="product-card">
+          <img src="images/istockphoto-638162036-612x612.webp" alt="حقيبة">
+          <h3>حقيبة جلدية</h3>
+          <p>حقيبة أنيقة وعملية لجميع المناسبات</p>
+              <button>إضافة للسلة</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- featured section -->
+    <section id="featured" class="featured">
+      <h2>المنتجات المميزة</h2>
+      <p class="featured-subtitle">اخترنا لك أجمل القطع الفاخرة بعناية</p>
+
+      <div class="featured-container container">
+        <div class="featured-card">
+          <div class="featured-img">
+            <img src="images/photo-1568618617636-d4b33f34f383.avif" alt="ساعة ذهبية">
+            <div class="overlay">
+              <button>إضافة للسلة</button>
+            </div>
+          </div>
+          <div class="featured-info">
+            <h3>ساعة ذهبية</h3>
+          </div>
+        </div>
+
+        <div class="featured-card">
+          <div class="featured-img">
+            <img src="images/premium_photo-1661683219892-571acf88ac41.avif" alt="خاتم فاخر">
+            <div class="overlay">
+              <button>إضافة للسلة</button>
+            </div>
+          </div>
+          <div class="featured-info">
+            <h3>خاتم فاخر</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="about">
+      <div class="about-container container">
+        <div class="about-text">
+          <h2>عن المتجر</h2>
+          <p>
+            متجر <strong>أكسسواراتي</strong> يقدم لك أجمل الأكسسوارات لتكملي أناقتك بكل ثقة.
+            نختار لك التصاميم بعناية، لتجمع بين الجمال، الجودة، والتميز.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-award-icon lucide-award">
+                <path
+                  d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+                <circle cx="12" cy="8" r="6" />
+              </svg>
+              <p>تصميمات عصرية وفريدة</p>
+            </div>
+            <div class="feature-card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-gem-icon lucide-gem">
+                <path d="M10.5 3 8 9l4 13 4-13-2.5-6" />
+                <path
+                  d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z" />
+                <path d="M2 9h20" />
+              </svg>
+              <p>خامات عالية الجودة</p>
+            </div>
+            <div class="feature-card">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-book-headphones-icon lucide-book-headphones">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
+                <path d="M8 12v-2a4 4 0 0 1 8 0v2" />
+                <circle cx="15" cy="12" r="1" />
+                <circle cx="9" cy="12" r="1" />
+              </svg>
+              <p>خدمة عملاء مميزة</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image">
+          <img src="images/photo-1633934542430-0905ccb5f050.avif" alt="أكسسوارات">
+        </div>
+      </div>
+    </section>
+
+    <!-- contact section -->
+    <section id="contact" class="container">
+      <h2>تواصل معنا</h2>
+      <div class="contact-box">
+        <form class="contact-form">
+          <div>
+            <label>الاسم</label>
+            <input type="text" placeholder="أدخل اسمك" required>
+          </div>
+          <div>
+            <label>البريد الإلكتروني</label>
+            <input type="email" placeholder="أدخل بريدك" required>
+          </div>
+          <div>
+            <label>الرسالة</label>
+            <textarea rows="5" placeholder="اكتب رسالتك هنا" required></textarea>
+          </div>
+          <button type="submit">إرسال</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Back To Top -->
+  <button id="back-to-top" aria-label="Scroll back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      class="lucide lucide-arrow-up-icon lucide-arrow-up">
+      <path d="m5 12 7-7 7 7" />
+      <path d="M12 19V5" />
+    </svg>
+  </button>
+
+  <!-- Product Popup Modal -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </span>
+      <img id="modalImg" src="" alt="صورة المنتج">
+      <h3 id="modalTitle">عنوان المنتج</h3>
+      <p id="modalDesc">وصف المنتج الكامل</p>
+      <button id="addToCartBtn">إضافة للسلة</button>
+    </div>
+  </div>
+
+  <!-- Cart Pouo Modal -->
+  <div id="cartBox" class="cart-box">
+    <div class="cart-box-content">
+      <span class="cart-box-close">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </span>
+      <h3>محتويات السلة</h3>
+      <div class="cart-box-items"></div>
+      <p class="cart-box-empty">السلة فارغة</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 أكسسواراتي. جميع الحقوق محفوظة.
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      offset: 100,
+      once: true,
+    });
+  </script>
+
+</body>
+
+</html>
